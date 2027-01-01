@@ -11,7 +11,9 @@ Android 17 with a sky behind everything: eight living themes, real glass, and on
 ![Base](https://img.shields.io/badge/Base-LineageOS-167C80?style=flat-square)
 ![Status](https://img.shields.io/badge/Status-In%20development-C2410C?style=flat-square)
 
-<img src="https://raw.githubusercontent.com/Cosmic-OS/.github/main/profile/screens.webp" width="720" alt="Home and lock screens of Voyager, Umbra, Cassini, Lyra and Olympus" />
+<a href="https://github.com/Cosmic-OS/.github/tree/main/screenshots"><img src="https://raw.githubusercontent.com/Cosmic-OS/.github/main/profile/screens.webp" alt="The home screens of all eight themes" /></a>
+
+**[See all screenshots](https://github.com/Cosmic-OS/.github/tree/main/screenshots)**
 
 </div>
 
