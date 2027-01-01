@@ -25,7 +25,7 @@ Android 17 with a sky behind everything: eight living themes, real glass, and on
 - **Eight themes that change the whole phone.** Launchpad, Voyager, Europa, Lyra, Cassini, Olympus, Umbra and Cygnus each bring their own sky, icons, dock, widgets and accent.
 - **Skies that live.** The sun flares, planets turn, and the sky rests when nobody is looking, to spare the battery.
 - **Glass that bends light.** Panels refract what is behind them, in the launcher, the notification drawer, Settings and our apps.
-- **A lock screen and always-on display of your own,** with scenes, clocks, colours and an editor.
+- **A lock screen and Always-On Display of your own,** with scenes, clocks, colours and an editor.
 - **The Island.** Calls, timers, music, recordings, rides and deliveries live around the camera.
 - **Galaxy.** One place for everything that Cosmic-OS adds. What Android has stays in Settings.
 - **Our own apps.** Gallery with search that runs on the phone, Calendar, Music, Phone, Contacts, Messages, Clock and Calculator, all in your theme.

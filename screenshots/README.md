@@ -100,7 +100,7 @@ At the edge of what can be seen.
 <td align="center"><a href="full/alerts.webp"><img src="full/alerts.webp" width="200" alt="Alerts in the notification drawer" /></a><br/>Alerts</td>
 <td align="center"><a href="full/island.webp"><img src="full/island.webp" width="200" alt="The Island with a timer" /></a><br/>The Island</td>
 <td align="center"><a href="full/lock-screen-editor.webp"><img src="full/lock-screen-editor.webp" width="200" alt="Lock screen editor" /></a><br/>Lock screen editor</td>
-<td align="center"><a href="full/always-on.webp"><img src="full/always-on.webp" width="200" alt="Always-on display" /></a><br/>Always-on display</td>
+<td align="center"><a href="full/always-on.webp"><img src="full/always-on.webp" width="200" alt="Always-On Display" /></a><br/>Always-On Display</td>
 </tr></table>
 
 <table><tr>
